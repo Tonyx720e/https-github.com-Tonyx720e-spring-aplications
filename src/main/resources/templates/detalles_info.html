@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="${Tutulo}">Pagina Spring boot</title>
+</head>
+<body>
+    <h1>Datos Empleado</h1>
+<ul>
+    <li><strong>Nombre:</strong> <span th:text="${empleado.nombre}"></span></li>
+    <li><strong>Apellido:</strong> <span th:text="${empleado.apellido}"></span></li>
+    <li><strong>correo:</strong> <span th:text="${empleado.correo}"></span></li>
+    <li>
+        <strong>direccion:</strong> 
+        <span th:text="${empleado.direccion !=null ? empleado.direccion : 'No tiene direccion' } "></span>
+    </li>
+    <li><strong>Id:</strong> <span th:text="${empleado.id}"></span></li>
+    <li><strong>Edad:</strong> <span th:text="${empleado.edad}"></span></li>
+    
+</ul>
+    <h1>tabla Lista empleados</h1>
+<table border="1">
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>Correo</th>
+            <th>Direccion</th>
+            <th>Id</th>
+            <th>Edad</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr th:each="empleado : ${Empleado}">
+            <td th:text="${empleado.nombre}"></td>
+            <td th:text="${empleado.apellido}"></td>
+            <td th:text="${empleado.correo}"></td>
+            <td th:text="${empleado.direccion != null ? empleado.direccion : 'No tiene direccion'}"></td>
+            <td th:text="${empleado.id}"></td>
+            <td th:text="${empleado.edad}"></td>
+        </tr>
+
+    
+</body>
+</html>

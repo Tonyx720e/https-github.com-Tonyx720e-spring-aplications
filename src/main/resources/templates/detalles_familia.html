@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en" xmlns: th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="${Titulo}">Document</title>
+</head>
+<body>
+    <h1>Datos familiares del trabajador</h1> 
+    <ul>
+        <li><strong>Nombre:<span th:text="${familiar.nombre}"></span></strong></li>
+        <li><strong>Apellido: <span th:text="${familiar.apellido}"></span></strong></li>
+        <li><strong>Parentesco <span th:text="${familiar.parentesco}"></span></strong></li>
+        <li><strong>Edad: <span th:text="${familiar.edad}"></span></strong></li>
+    </ul>
+    
+    
+</body>
+</html>
